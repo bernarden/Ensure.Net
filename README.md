@@ -1,7 +1,6 @@
 # Ensure.Net
 
 [![Build status](https://github.com/bernarden/Ensure.Net/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/bernarden/Ensure.Net/actions/workflows/build.yml)
-[![NuGet](https://img.shields.io/nuget/v/Ensure.Net.svg)](https://www.nuget.org/packages/Ensure.Net/)
 
 Ensure.Net is a simple yet functional argument validation library.
 
